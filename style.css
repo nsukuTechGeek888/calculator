@@ -1,0 +1,22 @@
+    .body{
+        background-color: black;
+        color: white;
+        font-size: 30px;
+      }
+    
+      .grey-button{
+        background-color: grey;
+        color:white;
+        border: none;
+        border-radius: 100px;
+        padding : 20px 20px;
+        
+      }
+
+      .orange-button{
+         background-color: rgb(223, 118, 20);
+        color:white;
+      border: none;
+        border-radius: 100px;
+        padding : 20px 20px;
+      }
